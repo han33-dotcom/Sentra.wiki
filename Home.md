@@ -2,9 +2,9 @@
 
 General project context and meeting records.
 
-- [Project background](Project-background)
-- [Meeting notes](Meeting-notes)
-- [Meeting note template](Meeting-note-template)
+- [Project background](Project%E2%80%90background)
+- [Meeting notes](Meeting%E2%80%90notes)
+- [Meeting note template](Meeting%E2%80%90note%E2%80%90template)
 - [References](References)
 
 Technical guides live in the [repository documentation](https://github.com/han33-dotcom/Sentra/tree/develop/docs).
